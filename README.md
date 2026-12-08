@@ -103,7 +103,8 @@ void yyerror(const char *s)
 }
 ```
 # OUTPUT
-<img width="2170" height="725" alt="image" src="https://github.com/user-attachments/assets/7cd62579-81ff-45f3-90da-39be7072c379" />
+<img width="1465" height="1073" alt="image" src="https://github.com/user-attachments/assets/b8da4b1f-05a1-438e-a3b9-773a26553cd2" />
+
 
 
 # RESULT
